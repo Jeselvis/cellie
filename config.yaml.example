@@ -1,0 +1,9 @@
+# cellie config — copy to config.yaml and fill in your credentials
+# config.yaml is gitignored
+
+api_url: https://api.example.com    # OpenAI-compatible image API base URL
+api_key: YOUR_API_KEY               # Bearer token / API key
+model: gpt-image-1                  # model name accepted by this endpoint
+
+background_size: "1280x720"         # 16:9 canvas for background + foreground layers
+character_size: "768x1024"          # portrait aspect for character sprites (pre-rembg)

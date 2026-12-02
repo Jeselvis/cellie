@@ -1,0 +1,14 @@
+requests
+pillow
+pyyaml
+# rembg installed with --no-deps to avoid llvmlite/LLVM build requirement.
+# Then install its non-LLVM deps: onnxruntime Pillow scipy scikit-image numpy pooch tqdm
+# See postprocess.py for the pymatting stub that satisfies rembg's import.
+rembg
+onnxruntime
+scipy
+scikit-image
+numpy
+pooch
+tqdm
+mcp[cli]

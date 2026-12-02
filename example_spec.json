@@ -1,0 +1,28 @@
+{
+  "name": "bar_scene_01",
+  "style": "south park paper cutout, 2D flat animation, slightly thick outlines, warm colours",
+  "depth_plan": "camera at table height looking into bar; open floor in immediate foreground 0-5ft; bar counter edge at 6ft (bottom of frame); bar stools and small tables in mid-ground at 10-15ft; back wall with liquor shelves and neon signs at 20ft; windows to night city at 30ft",
+  "layers": [
+    {
+      "id": "sky",
+      "layer": 0,
+      "description": "night sky visible through bar windows, city lights outside, stars"
+    },
+    {
+      "id": "back_wall",
+      "layer": 1,
+      "description": "bar back wall with shelves of backlit liquor bottles, neon beer signs, ambient glow"
+    },
+    {
+      "id": "midground",
+      "layer": 2,
+      "description": "bar interior middle distance, wooden bar stools, small round tables, dim overhead lamps"
+    },
+    {
+      "id": "counter",
+      "layer": 10,
+      "mode": "direct",
+      "description": "close-up bar counter top edge, dark polished wood, two beer taps, bar mat, bottom of frame only"
+    }
+  ]
+}

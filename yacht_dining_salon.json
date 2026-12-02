@@ -1,0 +1,23 @@
+{
+  "name": "yacht_dining_salon",
+  "style": "photorealistic interior photograph, luxury superyacht, warm cinematic lighting",
+  "depth_plan": "camera at seated eye level looking across table; empty air in immediate foreground 0-3ft; table edge and near tablecloth at 4ft (bottom of frame); chair backs and character zone at 5-7ft (mid-frame); far side of table with place settings at 8ft; salon walls, mahogany panelling and brass portholes at 20ft; ocean and stars beyond portholes",
+  "constraints": [
+    "NO people, NO figures, NO characters of any kind — room must be completely empty",
+    "NO tall centerpieces, candles, or floral arrangements on the table surface",
+    "chairs in upper half of frame, table surface in lower-middle band"
+  ],
+  "layers": [
+    {
+      "id": "salon_bg",
+      "layer": 0,
+      "description": "superyacht formal dining salon, long white-tablecloth dining table with 6 navy high-back chairs evenly spaced behind it, brass portholes with dark ocean and night stars beyond, crystal chandelier overhead, mahogany panelled walls, hardwood floor"
+    },
+    {
+      "id": "table_edge",
+      "layer": 10,
+      "mode": "direct",
+      "description": "near edge of a formal superyacht dining table, dark polished mahogany wood table edge, white linen tablecloth draped over and down the near side, full frame width, no chairs, no people, no place settings"
+    }
+  ]
+}

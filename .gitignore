@@ -1,0 +1,7 @@
+config.yaml
+._*
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+output/
